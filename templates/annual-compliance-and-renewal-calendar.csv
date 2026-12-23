@@ -1,0 +1,14 @@
+Filing/Renewal Item,Category,Frequency,Typical Lead Time Days,Owner,Due Date/Window,Status,Notes
+Business registration renewal (EXAMPLE),Legal,Annual,30,[Founder],[Anniversary of registration],Not started,Renewal rules and timing vary by jurisdiction
+Annual return / company information update (EXAMPLE),Legal,Annual,30,[Founder],[Set by local registry],Not started,Only if required where the business is registered
+Business licences or permits renewal (EXAMPLE),Legal,Annual,45,[Operations lead],[Per licence],Not started,Depends on activity and local authority
+Income / corporate tax return (EXAMPLE),Tax,Annual,60,[Accountant],[End of tax year + local deadline],Not started,Confirm deadlines with a local tax adviser
+Sales tax / VAT / GST returns (EXAMPLE),Tax,Quarterly,14,[Accountant],[Per filing period],Not started,Only if registered; frequency varies
+Payroll tax and social contributions filings (EXAMPLE),Tax,Monthly,7,[Payroll owner],[Per pay period],Not started,Only if you have employees
+Bookkeeping close and reconciliations (EXAMPLE),Tax,Monthly,5,[Bookkeeper],[First week of each month],In progress,Internal deadline
+General / professional liability insurance renewal (EXAMPLE),Insurance,Annual,30,[Founder],[Policy anniversary],Not started,Review cover before renewing
+Domain name renewal (EXAMPLE),Ops,Annual,30,[Operations lead],[Domain expiry date],Not started,Enable auto-renew and keep payment details current
+Trademark registration renewal (EXAMPLE),IP,Every 5-10 years (varies),180,[Founder],[Per registration],Not started,Renewal period depends on the trademark office
+Privacy policy and terms of service review (EXAMPLE),Legal,Annual,21,[Founder],[Annual review month],Not started,"Update when products, tools or laws change"
+Software subscriptions and contracts review (EXAMPLE),Ops,Quarterly,14,[Operations lead],[Quarter end],Not started,Cancel unused tools before auto-renewal
+Data protection / records retention review (EXAMPLE),Ops,Annual,30,[Founder],[Annual review month],Not started,Retention rules vary by jurisdiction

@@ -1,0 +1,16 @@
+Category,Line Item,Cost Type,Frequency,Est. Cost USD,Actual Cost USD,Variance USD,Essential/Optional,Notes
+Legal & Registration,Business registration / incorporation fees (EXAMPLE),One-Time,Once,450,475,25.00,Essential,Check fees with your local registry
+Legal & Registration,Founder / shareholder agreement drafting (EXAMPLE),One-Time,Once,800,,,Optional,Leave Actual blank until invoiced
+Banking & Payments,Business bank account setup (EXAMPLE),One-Time,Once,0,0,0.00,Essential,Some providers charge setup fees
+Banking & Payments,Payment processing fees (EXAMPLE),Recurring,Monthly,60,72,12.00,Essential,Usually a % of sales plus a fixed fee
+Accounting & Tax,Accounting software (EXAMPLE),Recurring,Monthly,30,30,0.00,Essential,
+Accounting & Tax,Accountant / bookkeeping service (EXAMPLE),Recurring,Quarterly,350,350,0.00,Optional,
+Brand & Web,Domain name registration (EXAMPLE),Recurring,Annual,15,14,-1.00,Essential,
+Brand & Web,Website hosting and builder (EXAMPLE),Recurring,Monthly,25,25,0.00,Essential,
+Brand & Web,Logo and brand basics (EXAMPLE),One-Time,Once,300,250,-50.00,Optional,
+Tools & Software,Email and office productivity suite (EXAMPLE),Recurring,Monthly,18,18,0.00,Essential,
+Tools & Software,CRM or customer database (EXAMPLE),Recurring,Monthly,40,0,-40.00,Optional,Using a free tier for now
+Insurance,General / professional liability insurance (EXAMPLE),Recurring,Annual,600,640,40.00,Essential,Cover depends on activity and local rules
+Marketing,Launch marketing budget (EXAMPLE),One-Time,Once,500,420,-80.00,Optional,
+Equipment,Laptop and peripherals (EXAMPLE),One-Time,Once,1200,1150,-50.00,Essential,
+Workspace,Coworking membership (EXAMPLE),Recurring,Monthly,150,150,0.00,Optional,
